@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Latest Current Affairs for UPSC, SSC, Banking exams - Updated daily with national, international, economy, and science news">
+    <meta name="keywords" content="current affairs, UPSC, SSC, Banking, government schemes, daily news">
+    <title>Daily Current Affairs - UPSC | SSC | Banking</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>📰 Current Affairs Daily</h1>
+                    <p class="tagline">Stay Updated | UPSC • SSC • Banking</p>
+                </div>
+                <div class="last-updated">
+                    <span class="update-label">Last Updated:</span>
+                    <span id="lastUpdateTime" class="update-time">Loading...</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Category Tabs -->
+    <nav class="category-nav">
+        <div class="container">
+            <div class="category-tabs">
+                <button class="tab-btn active" data-category="all">
+                    <span class="tab-icon">🌐</span>
+                    <span>All</span>
+                </button>
+                <button class="tab-btn" data-category="national">
+                    <span class="tab-icon">🇮🇳</span>
+                    <span>National</span>
+                </button>
+                <button class="tab-btn" data-category="international">
+                    <span class="tab-icon">🌍</span>
+                    <span>International</span>
+                </button>
+                <button class="tab-btn" data-category="economy">
+                    <span class="tab-icon">💰</span>
+                    <span>Economy</span>
+                </button>
+                <button class="tab-btn" data-category="science">
+                    <span class="tab-icon">🔬</span>
+                    <span>Science & Tech</span>
+                </button>
+                <button class="tab-btn" data-category="schemes">
+                    <span class="tab-icon">📋</span>
+                    <span>Govt Schemes</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Loading State -->
+            <div id="loadingState" class="loading-state">
+                <div class="spinner"></div>
+                <p>Fetching latest news...</p>
+            </div>
+
+            <!-- Error State -->
+            <div id="errorState" class="error-state" style="display: none;">
+                <div class="error-icon">⚠️</div>
+                <h3>Unable to load news</h3>
+                <p id="errorMessage">Please check your connection and try again.</p>
+                <button onclick="location.reload()" class="retry-btn">Retry</button>
+            </div>
+
+            <!-- News Grid -->
+            <div id="newsGrid" class="news-grid" style="display: none;">
+                <!-- News cards will be inserted here dynamically -->
+            </div>
+
+            <!-- Empty State -->
+            <div id="emptyState" class="empty-state" style="display: none;">
+                <div class="empty-icon">📭</div>
+                <h3>No news found</h3>
+                <p>Try selecting a different category</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About</h3>
+                    <p>Free daily current affairs for competitive exam aspirants. Updated automatically using trusted news sources.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Disclaimer</h3>
+                    <p>All news content is sourced from public APIs and RSS feeds. We provide headlines and summaries only. Click source links for full articles.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Data Sources</h3>
+                    <p>NewsAPI.org • Free tier with attribution</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Daily Current Affairs | Built with ❤️ for aspirants</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/demo-data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
